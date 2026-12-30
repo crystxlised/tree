@@ -8,3 +8,5 @@
 /metadata       ext4      /dev/block/platform/bootdevice/by-name/md_udc     flags=display=metadata
 /data           f2fs      /dev/block/by-name/userdata                       flags=display=data
 /misc           emmc      /dev/block/by-name/misc                           flags=display=misc
+/external_sd                                         vfat          /dev/block/mmcblk1p1 /dev/block/mmcblk1   flags=display="MicroSD";storage;wipeingui;removable
+/usb-otg                                             auto          /dev/block/sda1      /dev/block/sda       flags=display="USB OTG";storage;wipeingui;removable

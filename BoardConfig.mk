@@ -102,7 +102,7 @@ TW_USE_TOOLBOX := true
 
 # OrangeFox Recovery Configuration
 OF_MAINTAINER := crystxl_ised
-FOX_VERSION := R12.1_1
+FOX_MAINTAINER_PATCH_VERSION := 1
 FOX_BUILD_TYPE := Unofficial
 OF_SCREEN_H := 1600
 OF_STATUS_H := 80

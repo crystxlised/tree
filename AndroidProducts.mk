@@ -6,9 +6,9 @@
 #
 
 PRODUCT_MAKEFILES := \
-    $(LOCAL_DIR)/fox_a04.mk
+    $(LOCAL_DIR)/twrp_a04.mk
 
 COMMON_LUNCH_CHOICES := \
-    fox_a04-user \
-    fox_a04-userdebug \
-    fox_a04-eng
+    twrp_a04-user \
+    twrp_a04-userdebug \
+    twrp_a04-eng

@@ -16,7 +16,7 @@ $(call inherit-product, vendor/fox/config/common.mk)
 $(call inherit-product, device/samsung/a04/device.mk)
 
 PRODUCT_DEVICE := a04
-PRODUCT_NAME := fox_a04
+PRODUCT_NAME := twrp_a04
 PRODUCT_BRAND := samsung
 PRODUCT_MODEL := SM-A045F
 PRODUCT_MANUFACTURER := samsung
